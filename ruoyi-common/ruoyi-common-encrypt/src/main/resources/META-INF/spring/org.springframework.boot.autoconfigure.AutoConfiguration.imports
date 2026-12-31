@@ -1,0 +1,3 @@
+com.hmoob.common.encrypt.config.EncryptorAutoConfiguration
+com.hmoob.common.encrypt.config.ApiDecryptAutoConfiguration
+
